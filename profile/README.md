@@ -1,31 +1,50 @@
-# Awesome-llms-labs 🧪
+# Awesome-llms-labs
 
-Welcome! We're a small research lab curating **research-backed awesome-lists for the LLM landscape**. Every entry is verified against official sources — or explicitly flagged when it isn't. No invented specs, no hype-only entries.
+**Research-backed, verified awesome lists for the AI and LLM ecosystem.**
 
-## The family
+## Flagship lists
 
 | List | What it covers |
 |---|---|
-| [awesome-decisions-llms](https://github.com/awesome-llms-labs/awesome-decisions-llms) | LLMs for decision-making: decision-tuned models, benchmarks & evals, frameworks |
-| [awesome-fast-llms](https://github.com/awesome-llms-labs/awesome-fast-llms) | Inference-speed LLMs: models, providers, engines, optimization techniques |
-| [awesome-flagship-llms](https://github.com/awesome-llms-labs/awesome-flagship-llms) | Frontier flagship models, benchmark notes, verified pricing |
-| [awesome-flash-llms](https://github.com/awesome-llms-labs/awesome-flash-llms) | Flash-class efficiency models + where to deploy and serve them |
-| [awesome-free-llms](https://github.com/awesome-llms-labs/awesome-free-llms) | Genuinely free LLMs: free API tiers, free chat apps, open-weight local models |
-| [awesome-ai-agents](https://github.com/awesome-llms-labs/awesome-ai-agents) | The AI agent ecosystem: frameworks, tools, and platforms |
-| [awesome-ai-sandboxes](https://github.com/awesome-llms-labs/awesome-ai-sandboxes) | AI sandboxes: managed, open-source, and browser-based |
-| [awesome-jev](https://github.com/awesome-llms-labs/awesome-jev) | TypeSafe's Jev (System One): docs, examples, and resources |
-| [awesome-microVM](https://github.com/awesome-llms-labs/awesome-microVM) | The microVM ecosystem, from Firecracker to macOS-native runtimes |
-| [awesome-prompt-engineering](https://github.com/awesome-llms-labs/awesome-prompt-engineering) | Prompt engineering: techniques, patterns, and guides |
-| [awesome-llm-observability](https://github.com/awesome-llms-labs/awesome-llm-observability) | LLM observability: tracing, evals-ops, and monitoring |
-| [awesome-multimodal-llms](https://github.com/awesome-llms-labs/awesome-multimodal-llms) | Multimodal and vision-capable LLMs |
-| [awesome-AI-agent-orchestration](https://github.com/awesome-llms-labs/awesome-AI-agent-orchestration) | The agent coordination layer: orchestration frameworks, protocols, memory, platforms, evals, and papers |
-| [awesome-multi-agents-workflow](https://github.com/awesome-llms-labs/awesome-multi-agents-workflow) | Multi-agent collaboration: crews, swarms, supervisor teams, protocols, and the infrastructure that runs them |
-| [awesome-oss-macos](https://github.com/awesome-llms-labs/awesome-oss-macos) | Open-source macOS applications: 80 apps across 10 categories, all licenses verified |
-| [awesome-rag](https://github.com/awesome-llms-labs/awesome-rag) | Retrieval-augmented generation: vector stores, embeddings, chunking, frameworks, and evals |
-| [awesome-startup-credits](https://github.com/awesome-llms-labs/awesome-startup-credits) | Startup credit programs: cloud infra, AI API credits, devtools, and cash grants |
+| [awesome-ai-agents](https://github.com/Awesome-llms-labs/awesome-ai-agents) | The AI agent ecosystem: frameworks, platforms, coding and computer-use agents, orchestration, protocols, evals, memory, observability, security, and sandboxes |
+| [awesome-oss-macos](https://github.com/Awesome-llms-labs/awesome-oss-macos) | Genuinely open-source macOS apps and utilities, with honest verification flags |
+| [awesome-ai-sandboxes](https://github.com/Awesome-llms-labs/awesome-ai-sandboxes) | Sandboxed code-execution environments for AI agents and coding agents |
+| [awesome-rag](https://github.com/Awesome-llms-labs/awesome-rag) | Retrieval-augmented generation: frameworks, vector databases, embeddings, chunking, reranking, advanced patterns, evaluation, and papers |
+| [awesome-AI-agent-orchestration](https://github.com/Awesome-llms-labs/awesome-AI-agent-orchestration) | AI agent orchestration: multi-agent frameworks, agent protocols, orchestration patterns, memory, observability, evals, and benchmarks |
 
-All lists are public and MIT-licensed, ship machine-readable JSON data, docs, and green CI. Start with the [meta-index](https://github.com/awesome-llms-labs/awesome-llms) for the guided tour.
+## More lists
 
-## Contributing
+- [awesome-decisions-llms](https://github.com/Awesome-llms-labs/awesome-decisions-llms): LLMs and systems for decision-making
+- [awesome-fast-llms](https://github.com/Awesome-llms-labs/awesome-fast-llms): fast models, high-throughput providers, and serving engines
+- [awesome-flagship-llms](https://github.com/Awesome-llms-labs/awesome-flagship-llms): the most capable model from each major AI lab
+- [awesome-flash-llms](https://github.com/Awesome-llms-labs/awesome-flash-llms): fast, low-cost Flash-class models and where to serve them
+- [awesome-free-llms](https://github.com/Awesome-llms-labs/awesome-free-llms): free API tiers, free chat apps, and open-weight models
+- [awesome-multimodal-llms](https://github.com/Awesome-llms-labs/awesome-multimodal-llms): vision-language, video, and audio models
+- [awesome-multi-agents-workflow](https://github.com/Awesome-llms-labs/awesome-multi-agents-workflow): multi-agent workflow tools, frameworks, and research
+- [awesome-prompt-engineering](https://github.com/Awesome-llms-labs/awesome-prompt-engineering): prompt engineering techniques, frameworks, and evaluation
+- [awesome-llm-observability](https://github.com/Awesome-llms-labs/awesome-llm-observability): tracing, eval harnesses, guardrails, and gateways
+- [awesome-microVM](https://github.com/Awesome-llms-labs/awesome-microVM): lightweight VMMs, orchestration, and platforms
+- [awesome-jev](https://github.com/Awesome-llms-labs/awesome-jev): guides and examples for TypeSafe AI's Jev
+- [awesome-startup-credits](https://github.com/Awesome-llms-labs/awesome-startup-credits): cloud, AI/API, and dev-tool credit programs
 
-Every repo has a `CONTRIBUTING.md`. New entries must cite an official source; unverified entries are flagged, never fabricated. PRs welcome!
+The [awesome-llms](https://github.com/Awesome-llms-labs/awesome-llms) meta-index is the guided tour of the whole family.
+
+## How we curate
+
+- **Verified sources.** Every entry is checked against an official source. When something can't be verified, it is flagged as unverified, never invented.
+- **Machine-readable data.** Lists ship their entries as JSON alongside the README, so you can build on them.
+- **CI-checked links.** Links and data files are checked automatically on every pull request.
+- **No tracking links.** We remove referral codes and tracking parameters from every URL.
+- **Maker disclosure.** If you build or work on a tool you're submitting, say so in your pull request.
+
+## Contribute
+
+Pull requests are welcome. Please read the contributing guide for the list you're adding to:
+
+- [awesome-ai-agents](https://github.com/Awesome-llms-labs/awesome-ai-agents/blob/main/CONTRIBUTING.md)
+- [awesome-oss-macos](https://github.com/Awesome-llms-labs/awesome-oss-macos/blob/main/CONTRIBUTING.md)
+- [awesome-ai-sandboxes](https://github.com/Awesome-llms-labs/awesome-ai-sandboxes/blob/main/CONTRIBUTING.md)
+- [awesome-rag](https://github.com/Awesome-llms-labs/awesome-rag/blob/main/CONTRIBUTING.md)
+- [awesome-AI-agent-orchestration](https://github.com/Awesome-llms-labs/awesome-AI-agent-orchestration/blob/main/CONTRIBUTING.md)
+
+Every other list has its own `CONTRIBUTING.md` in its repository too.
