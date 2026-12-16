@@ -14,20 +14,12 @@
 
 ## More lists
 
-- [awesome-decisions-llms](https://github.com/Awesome-llms-labs/awesome-decisions-llms): LLMs and systems for decision-making
+- [Awesome-llm-asr](https://github.com/Awesome-llms-labs/Awesome-llm-asr): speech-recognition models, STT APIs, and benchmarks
+- [Awesome-llm-tts](https://github.com/Awesome-llms-labs/Awesome-llm-tts): neural TTS models, APIs, and voice cloning
 - [awesome-fast-llms](https://github.com/Awesome-llms-labs/awesome-fast-llms): fast models, high-throughput providers, and serving engines
-- [awesome-flagship-llms](https://github.com/Awesome-llms-labs/awesome-flagship-llms): the most capable model from each major AI lab
-- [awesome-flash-llms](https://github.com/Awesome-llms-labs/awesome-flash-llms): fast, low-cost Flash-class models and where to serve them
-- [awesome-free-llms](https://github.com/Awesome-llms-labs/awesome-free-llms): free API tiers, free chat apps, and open-weight models
-- [awesome-multimodal-llms](https://github.com/Awesome-llms-labs/awesome-multimodal-llms): vision-language, video, and audio models
 - [awesome-multi-agents-workflow](https://github.com/Awesome-llms-labs/awesome-multi-agents-workflow): multi-agent workflow tools, frameworks, and research
-- [awesome-prompt-engineering](https://github.com/Awesome-llms-labs/awesome-prompt-engineering): prompt engineering techniques, frameworks, and evaluation
-- [awesome-llm-observability](https://github.com/Awesome-llms-labs/awesome-llm-observability): tracing, eval harnesses, guardrails, and gateways
-- [awesome-microVM](https://github.com/Awesome-llms-labs/awesome-microVM): lightweight VMMs, orchestration, and platforms
 - [awesome-jev](https://github.com/Awesome-llms-labs/awesome-jev): guides and examples for TypeSafe AI's Jev
 - [awesome-startup-credits](https://github.com/Awesome-llms-labs/awesome-startup-credits): cloud, AI/API, and dev-tool credit programs
-
-The [awesome-llms](https://github.com/Awesome-llms-labs/awesome-llms) meta-index is the guided tour of the whole family.
 
 ## How we curate
 
