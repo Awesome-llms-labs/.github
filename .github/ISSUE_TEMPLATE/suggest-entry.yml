@@ -1,0 +1,64 @@
+name: Suggest an entry
+description: Propose a tool, project, or resource for this list.
+title: "Suggest: <name>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an entry. Please check the list and open issues first to avoid duplicates, and read the repository's CONTRIBUTING guide if it has one.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: The project's official name.
+      placeholder: e.g. Example Agent
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Homepage URL
+      description: The official homepage or documentation. No referral or tracking parameters, please.
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: input
+    id: repo-url
+    attributes:
+      label: Source repository URL
+      description: Leave blank if the project is not open source.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: false
+  - type: input
+    id: license
+    attributes:
+      label: License
+      description: SPDX identifier, or "Proprietary" for closed source.
+      placeholder: MIT, Apache-2.0, GPL-3.0, Proprietary
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: One-line description
+      description: What it is and what it does, in one neutral sentence.
+    validations:
+      required: true
+  - type: textarea
+    id: why-notable
+    attributes:
+      label: Why is it notable?
+      description: What sets it apart from entries already on the list? Adoption, unique approach, active maintenance, and so on.
+    validations:
+      required: true
+  - type: checkboxes
+    id: disclosure
+    attributes:
+      label: Maker disclosure
+      description: We list projects on their merits, and disclosure helps us review fairly.
+      options:
+        - label: I build, work on, or am otherwise affiliated with this project.
+          required: false
+        - label: I have checked that this project is not already on the list.
+          required: true
